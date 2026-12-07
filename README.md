@@ -1,6 +1,6 @@
-# Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
+# SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 07-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -34,21 +34,25 @@
 ## OUTPUT :
 
 ## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
+<img width="1427" height="1102" alt="c2d41209-95b5-44ed-9774-cc0ceb7af264" src="https://github.com/user-attachments/assets/4752ca0f-0ab9-43e5-b445-c73fd7cb59cb" />
+<img width="1427" height="1102" alt="6b123594-ba1d-47dc-8d08-aafe0ee06a66" src="https://github.com/user-attachments/assets/773a6f0f-b05a-4204-af02-f9e6563f638c" />
+
 
 ## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
+<img width="1426" height="1103" alt="8a80d1b5-dd4b-4bfe-bab9-257625e634ee" src="https://github.com/user-attachments/assets/7eeb728b-d506-4ecb-9b22-8afba8059240" />
+<img width="1427" height="1102" alt="96df40bd-746c-4533-9fdf-679c6b8a4a78" src="https://github.com/user-attachments/assets/14f08ff8-fc40-43ff-a408-b607d8dd2344" />
+
 
 ## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
+<img width="1427" height="1102" alt="450bc449-046c-46e4-ba66-503648aa0baa" src="https://github.com/user-attachments/assets/59d064a2-63fa-499b-8c2b-7d146a67af6f" />
+<img width="1427" height="1102" alt="cb7e638f-e378-402d-98b2-7ecd211ba5cd" src="https://github.com/user-attachments/assets/b2a59bb2-eb92-48aa-a010-d7161e15b589" />
+
+
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: VASUNTHARA SAI S 
+### Register Number: 212224230297
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
